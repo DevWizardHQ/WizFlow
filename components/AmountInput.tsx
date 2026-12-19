@@ -31,7 +31,7 @@ export function AmountInput({
 }: AmountInputProps) {
   const textColor = useThemeColor({}, "text");
   const placeholderColor = useThemeColor({}, "tabIconDefault");
-  const inputRef = useRef<TextInput>(null);
+  const inputRef = useRef<React.ComponentRef<typeof TextInput>>(null);
 
   const currencySymbol =
     CURRENCIES.find((c) => c.code === currency)?.symbol || "$";

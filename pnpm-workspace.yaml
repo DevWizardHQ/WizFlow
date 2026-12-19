@@ -1,2 +1,6 @@
 allowBuilds:
   unrs-resolver: true
+
+overrides:
+  "@expo/fingerprint>minimatch": "11.0.17"
+  "css-select>css-what": "^8.1.0"

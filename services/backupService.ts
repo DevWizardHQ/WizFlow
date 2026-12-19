@@ -23,7 +23,7 @@ export async function createBackup() {
   const transactions = await getAllTransactions();
   const settings = await getSettings();
 
-  const attachments = {};
+  const attachments: Record<string, string> = {};
   for (const transaction of transactions) {
     if (transaction.attachment_uri) {
       try {
