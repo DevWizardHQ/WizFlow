@@ -42,7 +42,7 @@ export const ACCOUNT_TYPES: {
  */
 export const DEFAULT_ACCOUNT = {
   name: "Main Account",
-  type: "bank",
+  type: "bank" as const,
   color: "#4CAF50", // Green
   icon: "business",
 };

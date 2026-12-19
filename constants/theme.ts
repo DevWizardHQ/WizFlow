@@ -8,8 +8,16 @@ import { Platform } from "react-native";
 const tintColorLight = "#0a7ea4";
 const tintColorDark = "#fff";
 
+const buttonColors = {
+  primary: "#096D91",
+  secondary: "#475569",
+  danger: "#B91C1C",
+  buttonText: "#fff",
+};
+
 export const Colors = {
   light: {
+    ...buttonColors,
     text: "#11181C",
     background: "#fff",
     tint: tintColorLight,
@@ -18,6 +26,7 @@ export const Colors = {
     tabIconSelected: tintColorLight,
   },
   dark: {
+    ...buttonColors,
     text: "#ECEDEE",
     background: "#151718",
     tint: tintColorDark,

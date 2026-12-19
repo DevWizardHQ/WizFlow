@@ -31,8 +31,19 @@ export function PieChart({
 
   if (!data || data.length === 0) {
     return (
-      <View style={{ width, height, justifyContent: "center", alignItems: "center", backgroundColor: "rgba(128,128,128,0.1)", borderRadius: 16 }}>
-        <ThemedText style={{ opacity: 0.5 }}>No breakdown data available</ThemedText>
+      <View
+        style={{
+          width,
+          height,
+          justifyContent: "center",
+          alignItems: "center",
+          backgroundColor: "rgba(128,128,128,0.1)",
+          borderRadius: 16,
+        }}
+      >
+        <ThemedText style={{ opacity: 0.5 }}>
+          No breakdown data available
+        </ThemedText>
       </View>
     );
   }
